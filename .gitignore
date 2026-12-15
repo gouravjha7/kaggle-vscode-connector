@@ -1,0 +1,29 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.kgpu/
+kaggle.json
+access_token
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Kaggle output downloads
+out/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+*.json.bak
+*.log

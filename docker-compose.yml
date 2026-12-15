@@ -1,0 +1,11 @@
+# Usage: docker compose run --rm kgpu up      (then: kgpu url / status / down)
+services:
+  kgpu:
+    build: .
+    image: kgpu:latest
+    volumes:
+      - ~/.kaggle:/root/.kaggle:ro   # Kaggle API token
+      - ~/.kgpu:/root/.kgpu          # ngrok token + current session
+    env_file:
+      - path: .env       # optional secrets/settings, see .env.example
+        required: false
